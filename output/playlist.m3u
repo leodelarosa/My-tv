@@ -177,8 +177,6 @@ https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2M
 https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
 #EXTINF:-1 tvg-id="CityNewsVancouver.ca" tvg-name="CityNews Vancouver - SD" group-title="🇨🇦 CANADA • 📰 News" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" tvg-language="English",CityNews Vancouver - SD
 https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
-#EXTINF:-1 tvg-id="CP24.ca" tvg-name="CP24 - SD" group-title="🇨🇦 CANADA • 📰 News" tvg-logo="https://i.imgur.com/YzjZUEl.png" tvg-language="English",CP24 - SD
-https://tvsen6.aynaott.com/cp24/index.m3u8
 #EXTINF:-1 tvg-id="FoxNewsChannel.us" tvg-name="Fox News Channel - SD" group-title="🇨🇦 CANADA • 📰 News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png" tvg-language="English",Fox News Channel - SD
 https://p14.usnlive.com/stream/foxnews.m3u8
 #EXTINF:-1 tvg-id="HamdardTV.ca" tvg-name="Hamdard TV - SD" group-title="🇨🇦 CANADA • 📰 News" tvg-logo="https://i.ibb.co/JcD2xck/logo-hamda.png" tvg-language="English",Hamdard TV - SD
@@ -705,6 +703,8 @@ https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
 http://45.167.1.138:8000/play/a06m
 #EXTINF:-1 tvg-id="UniversalComedy.us" tvg-name="Universal Comedy - SD" group-title="🇺🇸 USA • 🎬 Movies" tvg-logo="https://i.imgur.com/avBL8pQ.png" tvg-language="English",Universal Comedy - SD
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
+#EXTINF:-1 tvg-id="UniversalPremiere.us" tvg-name="Universal Premiere - East" group-title="🇺🇸 USA • 🎬 Movies" tvg-logo="https://i.imgur.com/KdFk80C.png" tvg-language="English",Universal Premiere - East
+http://45.130.161.15:8000/play/a03f/index.m3u8
 #EXTINF:-1 tvg-id="WatchitScream.us" tvg-name="Watch it Scream! - SD" group-title="🇺🇸 USA • 🎬 Movies" tvg-logo="https://i.imgur.com/bz3Caum.png" tvg-language="English",Watch it Scream! - SD
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
 #EXTINF:-1 tvg-id="WhiplashCinema.us" tvg-name="Whiplash Cinema - SD" group-title="🇺🇸 USA • 🎬 Movies" tvg-logo="https://whiplash.cc/assets/img/channels/whiplashcinema.png" tvg-language="English",Whiplash Cinema - SD
@@ -763,7 +763,7 @@ https://jmp2.uk/plu-668c5cb4f01dbe0008dd4082.m3u8
 https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8
 #EXTINF:-1 tvg-id="Cineenespanol.us" tvg-name="Cine en espanol - SD" group-title="🇺🇸 USA • 🎭 Entertainment • Español" tvg-logo="https://images.pluto.tv/channels/5cf96b1c4f1ca3f0629f4bf0/colorLogoPNG.png" tvg-language="Español",Cine en espanol - SD
 https://jmp2.uk/plu-5cf96b1c4f1ca3f0629f4bf0.m3u8
-#EXTINF:-1 tvg-id="Circle.us" tvg-name="Circle - SD" group-title="🇺🇸 USA • 🎭 Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Circle_Network_logo.svg/960px-Circle_Network_logo.svg.png" tvg-language="English",Circle - SD
+#EXTINF:-1 tvg-id="CircleCountry.us" tvg-name="Circle Country - SD" group-title="🇺🇸 USA • 🎭 Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Circle_Country_logo.webp/1280px-Circle_Country_logo.webp.png" tvg-language="English",Circle Country - SD
 https://circle-roku.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Comet.us" tvg-name="Comet - SD" group-title="🇺🇸 USA • 🎭 Entertainment" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc6hGmj4N40DjDiiDJZpq30HWu-4NrgcQok8XOS6g_o1YI798ogZyxIxM9k4NvdUFU_98&usqp=CAU" tvg-language="English",Comet - SD
 https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
@@ -901,6 +901,8 @@ https://jmp2.uk/plu-65c69bf23ef47d0008583967.m3u8
 https://rpn.bozztv.com/gusa/gusa-TVSFlashback/index.m3u8
 #EXTINF:-1 tvg-id="TVSVintageNetwork.us" tvg-name="TVS Vintage Network - SD" group-title="🇺🇸 USA • 🎭 Entertainment" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-vintage-network.jpg" tvg-language="English",TVS Vintage Network - SD
 https://rpn.bozztv.com/gusa/gusa-tvsvintage/index.m3u8
+#EXTINF:-1 tvg-id="UniversalReality.us" tvg-name="Universal Reality - SD" group-title="🇺🇸 USA • 🎭 Entertainment" tvg-logo="https://i.imgur.com/mqfUD1R.png" tvg-language="English",Universal Reality - SD
+http://45.130.161.15:8000/play/a03h/index.m3u8
 #EXTINF:-1 tvg-id="VH1QueensofReality.us" tvg-name="VH1 Queens of Reality - SD" group-title="🇺🇸 USA • 🎭 Entertainment" tvg-logo="https://images.pluto.tv/channels/66abefe5d2d50d00082c7d12/colorLogoPNG.png" tvg-language="English",VH1 Queens of Reality - SD
 https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8
 #EXTINF:-1 tvg-id="WipeoutXtra.us" tvg-name="Wipeout Xtra - SD" group-title="🇺🇸 USA • 🎭 Entertainment" tvg-logo="https://i.imgur.com/UDeCRW1.png" tvg-language="English",Wipeout Xtra - SD
@@ -1257,6 +1259,8 @@ https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
 https://tvsen6.aynaott.com/cnn/index.m3u8
 #EXTINF:-1 tvg-id="CNNenEspanol.us" tvg-name="CNN en Espanol - SD" group-title="🇺🇸 USA • 📰 News • Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" tvg-language="Español",CNN en Espanol - SD
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CNNHeadlinesInternational.us" tvg-name="CNN Headlines International - SD" group-title="🇺🇸 USA • 📰 News" tvg-logo="https://i.imgur.com/VgnnsuF.png" tvg-language="English",CNN Headlines International - SD
+https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8
 #EXTINF:-1 tvg-id="CNNOriginals.us" tvg-name="CNN Originals - SD" group-title="🇺🇸 USA • 📰 News" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png" tvg-language="English",CNN Originals - SD
 https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="DidgahTV.us" tvg-name="Didgah TV - SD" group-title="🇺🇸 USA • 📰 News" tvg-logo="https://i.imgur.com/3SeAyBS.png" tvg-language="English",Didgah TV - SD
@@ -1545,10 +1549,14 @@ https://main.duckhunting.playout.vju.tv/duckhuntingtv/main.m3u8
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2226
 #EXTINF:-1 tvg-id="ElevationChurchNetwork.us" tvg-name="Elevation Church Network - HD" group-title="🇺🇸 USA • 📺 General" tvg-logo="https://i.imgur.com/VosP75g.png" tvg-language="English",Elevation Church Network - HD
 https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="EnlaceTBN.us" tvg-name="Enlace TBN - SD" group-title="🇺🇸 USA • 📺 General • Español" tvg-logo="https://i.imgur.com/i8mgI5S.png" tvg-language="Español",Enlace TBN - SD
+http://45.130.161.15:8000/play/a02c/index.m3u8
 #EXTINF:-1 tvg-id="EntrepreneurTV.us" tvg-name="EntrepreneurTV - SD" group-title="🇺🇸 USA • 📺 General" tvg-logo="https://i.imgur.com/isRfHYZ.png" tvg-language="English",EntrepreneurTV - SD
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2506
 #EXTINF:-1 tvg-id="EscambiaCountyTV.us" tvg-name="Escambia County TV - SD" group-title="🇺🇸 USA • 📺 General" tvg-logo="https://i.imgur.com/TAvJdpo.png" tvg-language="English",Escambia County TV - SD
 https://cpcdn.azureedge.net/ESCAMBIACOFLLIVE1/ESCAMBIACOFLLIVE1/playlist.m3u8
+#EXTINF:-1 tvg-id="ESNETV.us" tvg-name="ESNE TV - SD" group-title="🇺🇸 USA • 📺 General • Español" tvg-logo="https://i.imgur.com/APhSi1Y.jpg" tvg-language="Español",ESNE TV - SD
+http://45.130.161.15:8000/play/a01n/index.m3u8
 #EXTINF:-1 tvg-id="ExtremaTV.us" tvg-name="Extrema TV - SD" group-title="🇺🇸 USA • 📺 General" tvg-logo="https://i.imgur.com/Z1QVkqu.png" tvg-language="English",Extrema TV - SD
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="FailArmy.us" tvg-name="FailArmy - US" group-title="🇺🇸 USA • 📺 General" tvg-logo="https://i.imgur.com/VIpQJxL.png" tvg-language="English",FailArmy - US
@@ -2273,12 +2281,16 @@ https://jmp2.uk/plu-5d48678d34ceb37d3c458a55.m3u8
 http://186.33.57.100:8000/play/a2on/index.m3u8
 #EXTINF:-1 tvg-id="AuroraMediaFilms.gt" tvg-name="Aurora Media Films - SD" group-title="🇬🇹 GUATEMALA • 🎬 Movies • Español" tvg-logo="https://i.imgur.com/DVC5w6H.png" tvg-language="Español",Aurora Media Films - SD
 https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel Latin America - Central America" group-title="🇬🇹 GUATEMALA • 🎬 Movies • Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-language="Español",Star Channel Latin America - Central America
+http://45.130.161.15:8000/play/a044/index.m3u8
 #EXTINF:-1 tvg-id="MaxivisionTV.gt" tvg-name="Maxivision TV - SD" group-title="🇬🇹 GUATEMALA • 🎭 Entertainment • Español" tvg-logo="https://i.imgur.com/UC8WrEN.jpg" tvg-language="Español",Maxivision TV - SD
 https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8
 #EXTINF:-1 tvg-id="SASTV.gt" tvg-name="SAS TV - SD" group-title="🇬🇹 GUATEMALA • 🎭 Entertainment • Español" tvg-logo="https://i.imgur.com/VShjB3o.png" tvg-language="Español",SAS TV - SD
 https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8
 #EXTINF:-1 tvg-id="Guatevision.gt" tvg-name="Guatevision - SD" group-title="🇬🇹 GUATEMALA • 📰 News • Español" tvg-logo="https://i.imgur.com/mbmHPnO.png" tvg-language="Español",Guatevision - SD
 http://200.115.120.1:8000/play/ca066/index.m3u8
+#EXTINF:-1 tvg-id="APlusGuate.gt" tvg-name="A+ Guate - SD" group-title="🇬🇹 GUATEMALA • 📺 General • Español" tvg-logo="https://i.imgur.com/BtGK7iZ.png" tvg-language="Español",A+ Guate - SD
+http://45.130.161.15:8000/play/a012/index.m3u8
 #EXTINF:-1 tvg-id="AmigosTVChiquimula.gt" tvg-name="Amigos TV Chiquimula - SD" group-title="🇬🇹 GUATEMALA • 📺 General • Español" tvg-logo="https://i.ibb.co/tLhcNTD/amigos-tv-chiquimula.png" tvg-language="Español",Amigos TV Chiquimula - SD
 http://45.166.93.156:9999/play/a0j2/index.m3u8
 #EXTINF:-1 tvg-id="BDTelevision.gt" tvg-name="BD Television - SD" group-title="🇬🇹 GUATEMALA • 📺 General • Español" tvg-logo="https://i.ibb.co/VBJhHkJ/Fda27b8e352949c39c8d88de33a284a4.png" tvg-language="Español",BD Television - SD
@@ -7023,6 +7035,10 @@ http://31.148.48.15/Boks_TV/index.m3u8
 https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
 #EXTINF:-1 tvg-id="CanalShowsport.ar@SD" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="🌎 WORLDWIDE • Sports",Canal Showsport (720p)
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+#EXTINF:-1 tvg-id="CanalPlusSport1.cz@SD" tvg-logo="https://i.imgur.com/Q3WjH1Q.png" group-title="🌎 WORLDWIDE • Sports",Canal+ Sport 1
+http://176.65.153.99:3001/play/a015/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusSport2.cz@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Canal%2B_Sport_2_PL.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=original" group-title="🌎 WORLDWIDE • Sports",Canal+ Sport 2
+http://176.65.153.99:3002/play/a01q/index.m3u8
 #EXTINF:-1 tvg-id="CanalPlusSport2SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739" group-title="🌎 WORLDWIDE • Sports",Canal+ Sport 2 SK
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
 #EXTINF:-1 tvg-id="CanalPlusSport3SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4c/CANAL%2B_SPORT_3.svg/revision/latest?cb=20241028202810" group-title="🌎 WORLDWIDE • Sports",Canal+ Sport 3 SK
@@ -7081,10 +7097,16 @@ https://cdn.pishow.tv/ott/live/1161/master.m3u8
 https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 tvg-id="DigiSport1.ro@SD" tvg-logo="https://i.imgur.com/5zMxDYq.png" group-title="🌎 WORLDWIDE • Sports",Digi Sport 1 (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
+#EXTINF:-1 tvg-id="DigiSport1.ro@HD" tvg-logo="https://i.imgur.com/5zMxDYq.png" group-title="🌎 WORLDWIDE • Sports",Digi Sport 1 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444075
 #EXTINF:-1 tvg-id="DigiSport2.ro@SD" tvg-logo="https://i.imgur.com/KWDUi3v.png" group-title="🌎 WORLDWIDE • Sports",Digi Sport 2 (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp
+#EXTINF:-1 tvg-id="DigiSport2.ro@HD" tvg-logo="https://i.imgur.com/KWDUi3v.png" group-title="🌎 WORLDWIDE • Sports",Digi Sport 2 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444080
 #EXTINF:-1 tvg-id="DigiSport3.ro@SD" tvg-logo="https://i.imgur.com/T1ci5UK.png" group-title="🌎 WORLDWIDE • Sports",Digi Sport 3 (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp
+#EXTINF:-1 tvg-id="DigiSport3.ro@HD" tvg-logo="https://i.imgur.com/T1ci5UK.png" group-title="🌎 WORLDWIDE • Sports",Digi Sport 3 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082
 #EXTINF:-1 tvg-id="DigiSport4.ro@SD" tvg-logo="https://i.imgur.com/Knj9I6f.png" group-title="🌎 WORLDWIDE • Sports",Digi Sport 4 (1080i)
 https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk4/v0zs285gok8g40g85.asp
 #EXTINF:-1 tvg-id="DongNaiTV2.vn@SD" tvg-logo="https://i.imgur.com/tNKPSkO.png" group-title="🌎 WORLDWIDE • Sports",Dong Nai TV 2 (720p)
@@ -7225,6 +7247,8 @@ https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playl
 https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
 #EXTINF:-1 tvg-id="FOX.mx@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="🌎 WORLDWIDE • Sports",FOX (1080p)
 http://186.33.57.100:8000/play/a1t9/index.m3u8
+#EXTINF:-1 tvg-id="FOXCentral.mx@Costa" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="🌎 WORLDWIDE • Sports",FOX Central (1080p)
+http://45.130.161.15:8000/play/a039/index.m3u8
 #EXTINF:-1 tvg-id="FOXCentral.mx@Nicaragua" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="🌎 WORLDWIDE • Sports",FOX Central Nicaragua (1080p)
 http://186.33.57.100:8000/play/a2r5/index.m3u8
 #EXTINF:-1 tvg-id="FOXCentral.mx@Pamana" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="🌎 WORLDWIDE • Sports",FOX Central Pamana (1080p)
@@ -7303,8 +7327,6 @@ https://stream-live.lrt.lt/plius/master.m3u8
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
 #EXTINF:-1 tvg-id="MSports.pk@SD" tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" group-title="🌎 WORLDWIDE • Sports",M Sports (1080p)
 https://cdn.rabta.stream/M-Sports/index.m3u8
-#EXTINF:-1 tvg-id="Match4.hu@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/55/Match4_2026.svg/revision/latest?cb=20260903131006" group-title="🌎 WORLDWIDE • Sports",Match4 (1080p)
-http://141.94.193.53/Match4_HD/index.m3u8
 #EXTINF:-1 tvg-id="MatchArena.ru@SD" tvg-logo="https://i.imgur.com/udTzwzu.png" group-title="🌎 WORLDWIDE • Sports",Match! Arena (720p)
 http://31.148.48.15/Match_Arena_HD/index.m3u8
 #EXTINF:-1 tvg-id="MatchBoets.ru@SD" tvg-logo="https://i.imgur.com/DogOkA4.png" group-title="🌎 WORLDWIDE • Sports",Match! Boets (576p)
@@ -7413,9 +7435,9 @@ https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
 https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8
 #EXTINF:-1 tvg-id="PremierSports1.ie@SD" tvg-logo="https://i.imgur.com/eOybZMU.png" group-title="🌎 WORLDWIDE • Sports",Premier Sports 1 (1080p)
 http://94.130.33.171:8089/160/index.m3u8
-#EXTINF:-1 tvg-id="PremierSports2.ph@SD" tvg-logo="https://i.imgur.com/UQeXWd2.png" group-title="🌎 WORLDWIDE • Sports",Premier Sports 2 (1080p)
+#EXTINF:-1 tvg-id="PremierSports2.ph@SD" tvg-logo="https://i.imgur.com/UQeXWd2.png" group-title="🌎 WORLDWIDE • Sports",Premier Sports 2 (1080p) [Geo-blocked]
 https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
-#EXTINF:-1 tvg-id="PremierSports.ph@SD" tvg-logo="https://i.imgur.com/BURPHzI.png" group-title="🌎 WORLDWIDE • Sports",Premier Sports (1080p)
+#EXTINF:-1 tvg-id="PremierSports.ph@SD" tvg-logo="https://i.imgur.com/BURPHzI.png" group-title="🌎 WORLDWIDE • Sports",Premier Sports (1080p) [Geo-blocked]
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimaSport1.ro@SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905" group-title="🌎 WORLDWIDE • Sports",Prima Sport 1 (576p)
 http://91.235.165.117:8001/play/a07x/index.m3u8
@@ -7425,6 +7447,8 @@ http://91.235.165.117:8001/play/a07y/index.m3u8
 http://91.235.165.117:8001/play/a07z/index.m3u8
 #EXTINF:-1 tvg-id="PrimaSport4.ro@SD" tvg-logo="https://i.imgur.com/lqaIIhc.png" group-title="🌎 WORLDWIDE • Sports",Prima Sport 4 (576p)
 http://91.235.165.117:8001/play/a080/index.m3u8
+#EXTINF:-1 tvg-id="PrimaSport5.ro@HD" tvg-logo="https://www.media-max.ro/wp-content/uploads/2022/11/Prima-Sport-5-HD-disponibil-in-grila-Vodafone.jpg" group-title="🌎 WORLDWIDE • Sports",Prima Sport 5 HD (1080p)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444111
 #EXTINF:-1 tvg-id="PrimaSportCzechia.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/69/Prima_Sport_%28Czech_Republic%29.svg/revision/latest?cb=20260728085614" group-title="🌎 WORLDWIDE • Sports",Prima Sport Czechia
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
 #EXTINF:-1 tvg-id="Prime.sy@HD" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="🌎 WORLDWIDE • Sports",Prime (Syria) (1080p)
@@ -7565,6 +7589,8 @@ http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8
 https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="TAPSports.ph@SD" tvg-logo="https://i.imgur.com/4GmuJMD.png" group-title="🌎 WORLDWIDE • Sports",TAP Sports (1080p) [Geo-blocked]
 https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8
+#EXTINF:-1 tvg-id="TDMas2.cr@SD" tvg-logo="https://i.imgur.com/zIYrbeX.png" group-title="🌎 WORLDWIDE • Sports",TD Mas 2
+http://45.130.161.15:8000/play/a00l/index.m3u8
 #EXTINF:-1 tvg-id="TenSportsPakistan.pk@SD" tvg-logo="https://i.imgur.com/7qS6TcE.png" group-title="🌎 WORLDWIDE • Sports",Ten Sports Pakistan (720p)
 https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="🌎 WORLDWIDE • Sports",Tigo Sports (Bolivia) (1080p)
@@ -7603,6 +7629,8 @@ https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
 https://5ca3e84a76d30.streamlock.net/tv43gto/tv43gto.smil/.m3u8
 #EXTINF:-1 tvg-id="TVMaticFight.br@SD" tvg-logo="https://i.imgur.com/l5PBcKN.png" group-title="🌎 WORLDWIDE • Sports",TVMatic Fight (720p)
 http://cdn.tvmatic.net/fight.m3u8
+#EXTINF:-1 tvg-id="TVMsportPlus.mt@SD" tvg-logo="https://i.imgur.com/YIreFti.png" group-title="🌎 WORLDWIDE • Sports",TVMsport+ (720p)
+https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8
 #EXTINF:-1 tvg-id="TVPSport.pl@SD" tvg-logo="https://i.imgur.com/JUZDOCO.png" group-title="🌎 WORLDWIDE • Sports",TVP Sport (1080p)
 https://tvpi.bartek.lol/tvpsport.m3u8
 #EXTINF:-1 tvg-id="TVRSport.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png" group-title="🌎 WORLDWIDE • Sports",TVR Sport (1440p)
@@ -7809,8 +7837,16 @@ http://213.91.179.28:8000/play/a05i
 https://cafefhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CanalCineDios.co@SD" tvg-logo="https://i.imgur.com/S4xqZgV.png" group-title="🌎 WORLDWIDE • Movies",Canal Cine Dios
 https://canal.mediaserver.com.co/live/cinedios.m3u8
+#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png" group-title="🌎 WORLDWIDE • Movies",Canal+ Action Europe Czechia
+http://176.65.153.99:3001/play/a017/index.m3u8
 #EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Slovakia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png" group-title="🌎 WORLDWIDE • Movies",Canal+ Action Europe Slovakia (720p)
 http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusCesko.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/Canal%2B_logo.svg/revision/latest?cb=20161116153721" group-title="🌎 WORLDWIDE • Movies",Canal+ Cesko
+http://176.65.153.99:3001/play/a01p/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusClassics.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3f/Canal%2B_Classics_2026.svg/revision/latest?cb=20261022162713" group-title="🌎 WORLDWIDE • Movies",Canal+ Classics
+http://176.65.153.99:3002/play/a01u/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusDramaCzechia.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/Canal%2B_Drama_2026.svg/revision/latest?cb=20261022161753" group-title="🌎 WORLDWIDE • Movies",Canal+ Drama Czechia
+http://176.65.153.99:3002/play/a00v/index.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn@SD" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="🌎 WORLDWIDE • Movies",CCTV-6 [Geo-blocked]
 https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTVStormTheater.cn@HD" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="🌎 WORLDWIDE • Movies",CCTV-Storm Theater (1080p)
@@ -7883,6 +7919,8 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
 https://cdn4.skygo.mn/live/disk1/CinemaTV/DASH-FTA/CinemaTV.mpd
 #EXTINF:-1 tvg-id="Cinema.ru@SD" tvg-logo="https://i.imgur.com/b5e9qUA.png" group-title="🌎 WORLDWIDE • Movies",Cinema (Russia)
 http://catchup.videoline.ru/cinema/playlist.m3u8
+#EXTINF:-1 tvg-id="CineMaraton.ro@SD" tvg-logo="https://i.imgur.com/BY8UZa0.png" group-title="🌎 WORLDWIDE • Movies",CineMaraton
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444187
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro@HD" tvg-logo="https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png" group-title="🌎 WORLDWIDE • Movies",Cinemaraton Plus (1080i)
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
 #EXTINF:-1 tvg-id="CinemaWorld.my@Vietnam" tvg-logo="https://i.imgur.com/D2qNVZ7.png" group-title="🌎 WORLDWIDE • Movies",CinemaWorld Vietnam (720p)
@@ -7951,6 +7989,8 @@ https://movies.ctbperth.net.au/hls/stream.m3u8
 http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
 #EXTINF:-1 tvg-id="DePeliculaPlus.mx@SD" tvg-logo="https://i.imgur.com/MMhSmDK.png" group-title="🌎 WORLDWIDE • Movies",De Pelicula Plus (1080p)
 http://200.115.120.1:8000/play/ca030/index.m3u8
+#EXTINF:-1 tvg-id="DHE.co@SD" tvg-logo="https://i.imgur.com/nsttoEa.png" group-title="🌎 WORLDWIDE • Movies",DHE (1080p)
+http://45.130.161.15:8000/play/a02r/index.m3u8
 #EXTINF:-1 tvg-id="Diema.bg@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b2/Diema.png/revision/latest?cb=20170315162656" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="🌎 WORLDWIDE • Movies",Diema
 http://213.91.179.28:8000/play/a045
 #EXTINF:-1 tvg-id="Domkino.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png" group-title="🌎 WORLDWIDE • Movies",Dom kino (576p)
@@ -7983,18 +8023,20 @@ http://176.118.197.101/Evrokino/index.m3u8
 http://31.148.48.15/Fan/index.m3u8
 #EXTINF:-1 tvg-id="FeniksplusKino.ru@SD" tvg-logo="https://i.imgur.com/S9OPMLE.png" group-title="🌎 WORLDWIDE • Movies",Feniks plus Kino (576p)
 http://31.148.48.15/Feniks_plus_kino/index.m3u8
-#EXTINF:-1 tvg-id="Film4.hu@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/19/Film4_2026.svg/revision/latest?cb=20260903130958" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Movies",Film4
+#EXTINF:-1 tvg-id="Film4.hu@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/19/Film4_2026.svg/revision/latest?cb=20260903130958" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Movies",Film4 (Hungary)
 http://88.212.7.14/live/film4_hun/index.m3u8
+#EXTINF:-1 tvg-id="Film4.uk@SD" tvg-logo="https://i.imgur.com/MTSgoGI.png" http-referrer="https://olsp.live.dash.c4assets.com" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Movies",Film4 (United Kingdom) (576p) [Geo-blocked]
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd
 #EXTINF:-1 tvg-id="FilmArts.ar@Panregional" tvg-logo="https://i.imgur.com/ukdmEKD.png" group-title="🌎 WORLDWIDE • Movies",Film & Arts (1080p)
 http://200.115.120.1:8000/play/ca131/index.m3u8
 #EXTINF:-1 tvg-id="FilmCafe.hu@Hungary" tvg-logo="https://i.imgur.com/jaKRnzU.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Movies",Film Cafe
 http://88.212.7.14/live/film_cafe/index.m3u8
 #EXTINF:-1 tvg-id="FilmCafe.hu@Romania" tvg-logo="https://i.imgur.com/jaKRnzU.png" group-title="🌎 WORLDWIDE • Movies",Film Cafe Romania (576i)
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
-#EXTINF:-1 tvg-id="FilmMania.hu@Romania" tvg-logo="https://i.imgur.com/crhsomk.png" group-title="🌎 WORLDWIDE • Movies",Film Mania Romania (480p)
-https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1 tvg-id="FilmNow.ro@SD" tvg-logo="https://i.imgur.com/sSoRvGz.png" group-title="🌎 WORLDWIDE • Movies",Film Now (576i)
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8
+#EXTINF:-1 tvg-id="FilmNow.ro@HD" tvg-logo="https://i.imgur.com/sSoRvGz.png" group-title="🌎 WORLDWIDE • Movies",Film Now HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444125
 #EXTINF:-1 tvg-id="FilmPlus.cz@SD" tvg-logo="https://i.imgur.com/OBYuY3S.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Movies",Film+ (Czech Republic)
 http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmPlus.hu@SD" tvg-logo="https://i.imgur.com/OWqzJyy.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Movies",Film+ (Hungary)
@@ -8117,6 +8159,8 @@ http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO2.ro@SD" tvg-logo="https://i.imgur.com/53mBgZI.png" group-title="🌎 WORLDWIDE • Movies",HBO 2 (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8
+#EXTINF:-1 tvg-id="HBO2.ro@HD" tvg-logo="https://i.imgur.com/53mBgZI.png" group-title="🌎 WORLDWIDE • Movies",HBO 2 (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444135
 #EXTINF:-1 tvg-id="HBO2CentralEurope.hu@HD" tvg-logo="https://i.imgur.com/JiWBsLQ.png" group-title="🌎 WORLDWIDE • Movies",HBO 2 Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO2_HD/index.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="🌎 WORLDWIDE • Movies",HBO 2 Latin America (720p)
@@ -8127,12 +8171,16 @@ http://45.171.64.30:6060/play/a00i/index.m3u8
 http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO3.ro@SD" tvg-logo="https://i.imgur.com/3QIHh2V.png" group-title="🌎 WORLDWIDE • Movies",HBO 3 (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8
+#EXTINF:-1 tvg-id="HBO3.ro@HD" tvg-logo="https://i.imgur.com/3QIHh2V.png" group-title="🌎 WORLDWIDE • Movies",HBO 3 (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444137
 #EXTINF:-1 tvg-id="HBO3CentralEurope.hu@HD" tvg-logo="https://i.imgur.com/3QIHh2V.png" group-title="🌎 WORLDWIDE • Movies",HBO 3 Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO3_HD/index.m3u8
 #EXTINF:-1 tvg-id="HBO.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/HBO_Silver_glossy_logo.svg/revision/latest?cb=20260529155924" group-title="🌎 WORLDWIDE • Movies",HBO (Czech Republic)
 http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="🌎 WORLDWIDE • Movies",HBO (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8
+#EXTINF:-1 tvg-id="HBO.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="🌎 WORLDWIDE • Movies",HBO (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133
 #EXTINF:-1 tvg-id="HBOAsia.sg@Vietnam" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" group-title="🌎 WORLDWIDE • Movies",HBO Asia (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 #EXTINF:-1 tvg-id="HBOAsia.sg@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png" group-title="🌎 WORLDWIDE • Movies",HBO Asia HD (1080p)
@@ -8605,10 +8653,10 @@ http://109.169.87.42:8080/stream/22/index.m3u8
 http://109.169.87.42:8080/stream/30/index.m3u8
 #EXTINF:-1 tvg-id="SkyCinemaUno.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Sky_Cinema_Uno_-_Logo_2021.svg/960px-Sky_Cinema_Uno_-_Logo_2021.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Movies",Sky Cinema Uno
 http://109.169.87.42:8080/stream/2/index.m3u8
-#EXTINF:-1 tvg-id="SkyShowtime1.ro@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626" group-title="🌎 WORLDWIDE • Movies",SkyShowtime 1
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
-#EXTINF:-1 tvg-id="SkyShowtime2.ro@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646" group-title="🌎 WORLDWIDE • Movies",SkyShowtime 2
-https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm
+#EXTINF:-1 tvg-id="SkyShowtime1.ro@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626" group-title="🌎 WORLDWIDE • Movies",SkyShowtime 1 (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444131
+#EXTINF:-1 tvg-id="SkyShowtime2.ro@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646" group-title="🌎 WORLDWIDE • Movies",SkyShowtime 2 (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444132
 #EXTINF:-1 tvg-id="SL1.ir@SD" tvg-logo="https://i.imgur.com/n9cuM2W.jpg" group-title="🌎 WORLDWIDE • Movies",SL 1
 https://slonehls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SL2.ir@SD" tvg-logo="https://i.imgur.com/BVuUx5R.jpg" group-title="🌎 WORLDWIDE • Movies",SL 2
@@ -8741,6 +8789,8 @@ http://138.201.201.47/playlist.php?id=viasat_kino
 http://176.61.157.250/TV1000/index.m3u8
 #EXTINF:-1 tvg-id="ViasatKino.ua@Bulgaria" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="🌎 WORLDWIDE • Movies",Viasat Kino (Ukraine) Bulgaria
 http://85.14.32.26:8800/udp/239.100.10.100:5000
+#EXTINF:-1 tvg-id="ViasatKino.ua@Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg" group-title="🌎 WORLDWIDE • Movies",Viasat Kino (Ukraine) Romania (576i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444189
 #EXTINF:-1 tvg-id="ViasatKinoAction.ua@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Movies",Viasat Kino Action
 http://138.201.201.47/playlist.php?id=viasat_action
 #EXTINF:-1 tvg-id="ViasatKinoComedy.ua@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Movies",Viasat Kino Comedy
@@ -9265,8 +9315,8 @@ https://cdn.rostelekom-tv.xyz/live/HSxyMqDlSVR54UTN.m3u8
 https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8
 #EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Series",Viasat Epic Drama Czechia
 http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg" group-title="🌎 WORLDWIDE • Series",Viasat Epic Drama Romania (576i)
-https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8
+#EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg" group-title="🌎 WORLDWIDE • Series",Viasat Epic Drama Romania (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444035
 #EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Ukraine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg" group-title="🌎 WORLDWIDE • Series",Viasat Epic Drama Ukraine (576p)
 http://195.189.60.253/118/index.m3u8
 #EXTINF:-1 tvg-id="VideolandDrama.tw@SD" tvg-logo="https://drama.videoland.com.tw/images/drama_logo.png" group-title="🌎 WORLDWIDE • Series",Videoland Drama
@@ -9361,6 +9411,8 @@ https://adultswim-vodlive.cdn.turner.com/live/channel-5/stream.m3u8
 https://adultswim-vodlive.cdn.turner.com/live/infomercials/stream.m3u8
 #EXTINF:-1 tvg-id="AdultSwimLastStreamOnTheLeft.us@SD" tvg-logo="https://i.imgur.com/bnZCZD2.png" group-title="🌎 WORLDWIDE • Entertainment",Adult Swim Last Stream On The Left (1080p) [Geo-blocked]
 https://adultswim-vodlive.cdn.turner.com/live/lsotl/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" group-title="🌎 WORLDWIDE • Entertainment",Adult Swim Latin America (1080p)
+http://45.130.161.15:8000/play/a01u/index.m3u8
 #EXTINF:-1 tvg-id="AdultSwimMetalocalypse.us@SD" tvg-logo="https://i.imgur.com/CaKq6Mt.png" group-title="🌎 WORLDWIDE • Entertainment",Adult Swim Metalocalypse (1080p) [Geo-blocked]
 https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8
 #EXTINF:-1 tvg-id="AguacateTV.ve@SD" tvg-logo="https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg" group-title="🌎 WORLDWIDE • Entertainment",Aguacate TV (1080p)
@@ -9437,12 +9489,14 @@ https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0
 http://88.212.15.50/live/test_white/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNWhite.us@Portugal" tvg-logo="https://i.imgur.com/47IKxmt.png" group-title="🌎 WORLDWIDE • Entertainment",AXN White (United States) Portugal
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a
+#EXTINF:-1 tvg-id="AzClic.mx@SD" tvg-logo="https://i.imgur.com/ClqIQ4M.png" group-title="🌎 WORLDWIDE • Entertainment",Az Clic (1080p)
+http://45.130.161.15:8000/play/a02s/index.m3u8
 #EXTINF:-1 tvg-id="AztecaInternacional.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png" group-title="🌎 WORLDWIDE • Entertainment",Azteca Internacional (1080p)
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 #EXTINF:-1 tvg-id="BacanTeVeo.ec@SD" tvg-logo="https://i.imgur.com/m1LK6rY.png" group-title="🌎 WORLDWIDE • Entertainment",Bacan Te Veo (360p)
 https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCFirst.uk@Romania" tvg-logo="https://i.imgur.com/UBoBYUI.png" group-title="🌎 WORLDWIDE • Entertainment",BBC First Romania (576i)
-https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8
+#EXTINF:-1 tvg-id="BBCFirst.uk@Romania" tvg-logo="https://i.imgur.com/UBoBYUI.png" group-title="🌎 WORLDWIDE • Entertainment",BBC First Romania (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444175
 #EXTINF:-1 tvg-id="BBCFirst.uk@Turkiye" tvg-logo="https://i.imgur.com/UBoBYUI.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Entertainment",BBC First Turkiye
 http://88.212.7.14/live/bbc_first/index.m3u8
 #EXTINF:-1 tvg-id="BEATTV.nl@SD" tvg-logo="https://i.imgur.com/egK33Dj.png" group-title="🌎 WORLDWIDE • Entertainment",BEATTV (1080p)
@@ -9653,6 +9707,8 @@ http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
 http://102.129.186.182:81/discovery/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="🌎 WORLDWIDE • Entertainment",Discovery Channel (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="🌎 WORLDWIDE • Entertainment",Discovery Channel (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444150
 #EXTINF:-1 tvg-id="DiscoveryChannel.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="🌎 WORLDWIDE • Entertainment",Discovery Channel (Russia) (1080p)
 http://217.113.17.129/Discovery/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png" group-title="🌎 WORLDWIDE • Entertainment",Discovery Channel (United Kingdom) (720p)
@@ -9669,6 +9725,8 @@ http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 http://38.250.174.39:8199/play/a01i/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us@Brazil" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="🌎 WORLDWIDE • Entertainment",Discovery World Brazil (720p) [Geo-blocked]
 http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
+#EXTINF:-1 tvg-id="Diva.ro@HD" tvg-logo="https://i.imgur.com/bgBZgW0.png" group-title="🌎 WORLDWIDE • Entertainment",Diva (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444037
 #EXTINF:-1 tvg-id="Diva.ro@SD" tvg-logo="https://i.imgur.com/bgBZgW0.png" group-title="🌎 WORLDWIDE • Entertainment",Diva SD (576i)
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8
 #EXTINF:-1 tvg-id="DreamTV.mn@SD" tvg-logo="https://www.mongolsat.mn/assets/img/channel/701.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Entertainment",DreamTV (1080p)
@@ -9683,6 +9741,8 @@ https://live.skystream.in/live/drishyakarunagapally/index.m3u8
 http://85.237.89.70:9590/uk-s/E4/index.m3u8
 #EXTINF:-1 tvg-id="E24.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_E24/images/LOGO_HD/image.png" group-title="🌎 WORLDWIDE • Entertainment",E 24 (720p)
 https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
+#EXTINF:-1 tvg-id="E.ro@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ef/E%21_2022_%28Scarlet%29.svg/revision/latest?cb=20260709150437" group-title="🌎 WORLDWIDE • Entertainment",E! (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444157
 #EXTINF:-1 tvg-id="ELatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="🌎 WORLDWIDE • Entertainment",E! Latin America (1080p)
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us@Andes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="🌎 WORLDWIDE • Entertainment",E! Latin America Andes (720p)
@@ -10101,6 +10161,8 @@ https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
 #EXTINF:-1 tvg-id="MTV.jp@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="🌎 WORLDWIDE • Entertainment",MTV (Japan)
 http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
+#EXTINF:-1 tvg-id="MTV.tw@SD" tvg-logo="https://i.imgur.com/b9rvTjr.png" group-title="🌎 WORLDWIDE • Entertainment",MTV (Taiwan)
+http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw
 #EXTINF:-1 tvg-id="MTV.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="🌎 WORLDWIDE • Entertainment",MTV (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 #EXTINF:-1 tvg-id="MTVAva.fi@HD" tvg-logo="https://i.imgur.com/WxNCiAk.png" group-title="🌎 WORLDWIDE • Entertainment",MTV Ava (720p)
@@ -10709,6 +10771,8 @@ https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 https://e4955b54.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="ZeeTelugu.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TELUGU/images/LOGO_HD/LOGO_HD_image.png" group-title="🌎 WORLDWIDE • Entertainment",Zee Telugu HD (576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8
+#EXTINF:-1 tvg-id="ZikaTV.fr@HD" tvg-logo="https://tv.zikamansle.fr/antenne/habillage-v2/logo.svg" group-title="🌎 WORLDWIDE • Entertainment",ZikaTV (720p)
+https://tv.zikamansle.fr/flux-direct/live.m3u8
 #EXTINF:-1 tvg-id="Zingabad.in@SD" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/zingabad.png" group-title="🌎 WORLDWIDE • Entertainment",Zingabad (1080p)
 https://stream.ottlive.co.in/zingabad/index.m3u8
 #EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-logo="https://i.imgur.com/gE166hZ.jpeg" group-title="🌎 WORLDWIDE • Entertainment",Zodiak TV (1080p)
@@ -10731,6 +10795,8 @@ http://45.251.32.131:8096/ANIMAL_PLANET/index.m3u8
 http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="🌎 WORLDWIDE • Documentary",Animal Planet (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanetEurope.uk@Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="🌎 WORLDWIDE • Documentary",Animal Planet Europe Romania (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444152
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="🌎 WORLDWIDE • Documentary",Animal Planet Latin America HD (1080p)
 http://200.50.155.180:8010/play/animal/index.m3u8
 #EXTINF:-1 tvg-id="AsharqDiscovery.sa@SD" tvg-logo="https://i.imgur.com/Czxi7yk.png" group-title="🌎 WORLDWIDE • Documentary",Asharq Discovery (1080p)
@@ -10743,6 +10809,8 @@ http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
 http://88.212.7.14/live/bbce_hun/index.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.uk@Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-title="🌎 WORLDWIDE • Documentary",BBC Earth Romania (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
+#EXTINF:-1 tvg-id="BBCEarth.uk@RomaniaHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-title="🌎 WORLDWIDE • Documentary",BBC Earth Romania HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174
 #EXTINF:-1 tvg-id="BBCFour.uk@UK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png" group-title="🌎 WORLDWIDE • Documentary",BBC Four (1080p)
 http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 #EXTINF:-1 tvg-id="BloombergOriginals.us@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png" group-title="🌎 WORLDWIDE • Documentary",Bloomberg Originals SD (1080p)
@@ -10783,6 +10851,8 @@ https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
 #EXTINF:-1 tvg-id="DocuBox.nl@SD" tvg-logo="https://i.imgur.com/pX4U9OG.png" group-title="🌎 WORLDWIDE • Documentary",DocuBox
 https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="DocuBox.nl@Romania" tvg-logo="https://i.imgur.com/pX4U9OG.png" group-title="🌎 WORLDWIDE • Documentary",DocuBox Romania (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444183
 #EXTINF:-1 tvg-id="DocuBox.nl@Russia" tvg-logo="https://i.imgur.com/pX4U9OG.png" group-title="🌎 WORLDWIDE • Documentary",DocuBox Russia
 http://194.213.121.1:4321/udp/228.0.0.226:1234
 #EXTINF:-1 tvg-id="Dokusat.de@SD" tvg-logo="https://i.imgur.com/GadfTwF.png" group-title="🌎 WORLDWIDE • Documentary",Dokusat (1080p)
@@ -10825,6 +10895,8 @@ http://88.212.7.14/live/history_hun/index.m3u8
 https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="History.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="🌎 WORLDWIDE • Documentary",History (Romania) (576i)
 http://91.235.165.117:8001/play/a08t/index.m3u8
+#EXTINF:-1 tvg-id="History.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="🌎 WORLDWIDE • Documentary",History (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444167
 #EXTINF:-1 tvg-id="History.si@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="🌎 WORLDWIDE • Documentary",History (Slovenia) (1080p)
 https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
 #EXTINF:-1 tvg-id="HistoryAsia.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="🌎 WORLDWIDE • Documentary",History Asia (720p)
@@ -10901,6 +10973,8 @@ http://138.121.15.230:9002/NAT-GEO/index.m3u8
 http://46.32.176.50/NationalGeographicHD/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="🌎 WORLDWIDE • Documentary",National Geographic (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="🌎 WORLDWIDE • Documentary",National Geographic (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159
 #EXTINF:-1 tvg-id="NationalGeographic.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="🌎 WORLDWIDE • Documentary",National Geographic (Russia) (1080p)
 http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="🌎 WORLDWIDE • Documentary",National Geographic Latin America (1080p)
@@ -11037,18 +11111,24 @@ https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8
 http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ViasatExplore.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" group-title="🌎 WORLDWIDE • Documentary",Viasat Explore (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8
+#EXTINF:-1 tvg-id="ViasatExplore.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" group-title="🌎 WORLDWIDE • Documentary",Viasat Explore (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444166
 #EXTINF:-1 tvg-id="ViasatHistory.bg@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Documentary",Viasat History (Bulgaria) (1080p)
 https://shift03.isp.bg/ViasatHistory_HD/index.m3u8
 #EXTINF:-1 tvg-id="ViasatHistory.cz@SD" tvg-logo="https://i.imgur.com/wRP9XA7.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Documentary",Viasat History (Czech Republic)
 http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ViasatHistory.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg" group-title="🌎 WORLDWIDE • Documentary",Viasat History (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8
+#EXTINF:-1 tvg-id="ViasatHistory.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg" group-title="🌎 WORLDWIDE • Documentary",Viasat History (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444164
 #EXTINF:-1 tvg-id="ViasatNature.bg@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Documentary",Viasat Nature (Bulgaria) (1080p)
 https://shift03.isp.bg/ViasatNature_HD/index.m3u8
 #EXTINF:-1 tvg-id="ViasatNature.cz@SD" tvg-logo="https://i.imgur.com/ousRqqD.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Documentary",Viasat Nature (Czech Republic)
 http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ViasatNature.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" group-title="🌎 WORLDWIDE • Documentary",Viasat Nature (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8
+#EXTINF:-1 tvg-id="ViasatNature.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" group-title="🌎 WORLDWIDE • Documentary",Viasat Nature (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444165
 #EXTINF:-1 tvg-id="wedotvBigStories.ch@INT" tvg-logo="https://i.imgur.com/6uB2U0y.png" group-title="🌎 WORLDWIDE • Documentary",wedotv Big Stories (1080p)
 https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
 #EXTINF:-1 tvg-id="WildEarth.za@SD" tvg-logo="https://i.imgur.com/Vhv5gjN.png" group-title="🌎 WORLDWIDE • Documentary",WildEarth (1080p)
@@ -11385,12 +11465,16 @@ https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
 https://foxkidstv.be:3369/stream/play.m3u8
 #EXTINF:-1 tvg-id="JiangxiChildrensChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jxtv6.jpg" group-title="🌎 WORLDWIDE • Kids",Jiangxi Children's Channel
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8
-#EXTINF:-1 tvg-id="JimJam.hu@SD" tvg-logo="https://i.imgur.com/ODhkYyx.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Kids",JimJam
+#EXTINF:-1 tvg-id="JimJam.hu@SD" tvg-logo="https://i.imgur.com/ODhkYyx.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="🌎 WORLDWIDE • Kids",JimJam (Hungary)
 http://88.212.7.14/live/jim_jam_hun/index.m3u8
-#EXTINF:-1 tvg-id="JimJam.hu@Czechia" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="🌎 WORLDWIDE • Kids",JimJam Czechia
+#EXTINF:-1 tvg-id="JimJam.hu@Czechia" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="🌎 WORLDWIDE • Kids",JimJam (Hungary) Czechia
 http://88.212.15.50/live/test_jim_jam/playlist.m3u8
+#EXTINF:-1 tvg-id="JimJam.ro@SD" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="🌎 WORLDWIDE • Kids",JimJam (Romania) (576i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222
 #EXTINF:-1 tvg-id="JimJamEurope.uk@SD" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="🌎 WORLDWIDE • Kids",JimJam Europe (720p) [Geo-blocked]
 http://212.5.144.156:8080/jimjam/index.m3u8
+#EXTINF:-1 tvg-id="JimJamMEA.uk@SD" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="🌎 WORLDWIDE • Kids",JimJam MEA
+http://204.152.198.164:520/stream/pruebas/jimjamme/master.m3u8
 #EXTINF:-1 tvg-id="Junior.il@SD" tvg-logo="https://i.imgur.com/w8fYTnw.png" group-title="🌎 WORLDWIDE • Kids",Junior (720p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="KidsTV.id@SD" tvg-logo="https://i.imgur.com/B5YiUIP.png" group-title="🌎 WORLDWIDE • Kids",Kids TV
@@ -11413,6 +11497,8 @@ https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="LogosTVKids.es@SD" tvg-logo="https://i.imgur.com/Kr3U3Ub.png" group-title="🌎 WORLDWIDE • Kids",Logos TV Kids (720p) [Not 24/7]
 https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8
+#EXTINF:-1 tvg-id="LooLooKidsTV.ro@SD" tvg-logo="https://tv.loolookids.com/assets/identity/logo.png" group-title="🌎 WORLDWIDE • Kids",LooLoo Kids TV
+http://91.235.165.117:8001/play/a08v/index.m3u8
 #EXTINF:-1 tvg-id="MNetKids.mk@SD" tvg-logo="https://i.imgur.com/SbKkpuH.png" group-title="🌎 WORLDWIDE • Kids",M-Net Kids (720p)
 http://ares.mnet.mk/hls/mnet-kids.m3u8
 #EXTINF:-1 tvg-id="Mama.ru@SD" tvg-logo="https://i.imgur.com/kmMIjjf.png" group-title="🌎 WORLDWIDE • Kids",Mama (576p)
@@ -11657,6 +11743,8 @@ https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
 https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8
 #EXTINF:-1 tvg-id="ShandongTVChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/ph7YKNa.png" group-title="🌎 WORLDWIDE • Kids",Shandong TV Children's Channel (406p) [Geo-blocked]
 http://livealone302.iqilu.com/iqilu/sepd.m3u8
+#EXTINF:-1 tvg-id="SkyKids.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png" group-title="🌎 WORLDWIDE • Kids",Sky Kids (720p)
+http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 #EXTINF:-1 tvg-id="SmileTV.ru@HD" tvg-logo="https://static.tildacdn.com/tild3936-3138-4234-b536-326531343933/-_13x.png" group-title="🌎 WORLDWIDE • Kids",Smile TV (720p)
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Detskoe.ru@SD" tvg-logo="https://i.imgur.com/1hsNeTa.png" group-title="🌎 WORLDWIDE • Kids",Smotrim 100% Detskoe (1080p)
@@ -12237,6 +12325,8 @@ https://streaming.magentamusik.de/csm/573870/magentamusik1/index.m3u8
 https://bss1.neterra.tv/magictv/magictv.m3u8
 #EXTINF:-1 tvg-id="MagicTV.ro@SD" tvg-logo="https://i.imgur.com/9izrr4d.png" group-title="🌎 WORLDWIDE • Music",Magic TV (Romania) (720p)
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
+#EXTINF:-1 tvg-id="MagicTV.ro@HD" tvg-logo="https://i.imgur.com/9izrr4d.png" group-title="🌎 WORLDWIDE • Music",Magic TV (Romania) HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444200
 #EXTINF:-1 tvg-id="Maidan.ru@SD" tvg-logo="https://i.imgur.com/C8CCjZK.png" group-title="🌎 WORLDWIDE • Music",Maidan (720p)
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MaimonTVCanal3.do@SD" tvg-logo="https://i.imgur.com/twldaaC.png" group-title="🌎 WORLDWIDE • Music",Maimon TV Canal 3 (720p) [Not 24/7]
@@ -12431,8 +12521,8 @@ https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8
 https://oneadriaapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="OneMusicTelevision.de@SD" tvg-logo="https://i.imgur.com/dLgoKJ0.png" group-title="🌎 WORLDWIDE • Music",One Music Television
 https://oneapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 tvg-id="OneTV.lb@SD" tvg-logo="https://i.imgur.com/O4DuR9G.png" group-title="🌎 WORLDWIDE • Music",One TV (720p) [Not 24/7]
-https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8
+#EXTINF:-1 tvg-id="OneTV.lb@SD" tvg-logo="https://i.imgur.com/O4DuR9G.png" group-title="🌎 WORLDWIDE • Music",One TV (1080p)
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/one/playlist.m3u8
 #EXTINF:-1 tvg-id="OneFM.lb@SD" tvg-logo="https://i.ibb.co/Vp2G9wTz/onefmlb.png" group-title="🌎 WORLDWIDE • Music",OneFM (720p) [Not 24/7]
 https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8
 #EXTINF:-1 tvg-id="OnlineTVNusantara.id@SD" tvg-logo="https://i.imgur.com/E9CCIpP.jpg" group-title="🌎 WORLDWIDE • Music",Online TV Nusantara (720p) [Not 24/7]
